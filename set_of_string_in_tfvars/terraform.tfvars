@@ -1,0 +1,1 @@
+setofstring = ["aajkafirstrg", "aajkasecondrg", "aajkathirdrg"]
